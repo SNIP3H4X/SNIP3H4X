@@ -124,8 +124,8 @@ A community content pack for **Hytale**, expanding gameplay with custom food ite
 
 <pre>root@wired:~$ ./connect --all</pre>
 
-- 🌐 Portfolio: `[COMING SOON]` [https://yourportfolio.com](https://yourportfolio.com)
-- 💼 LinkedIn: `[COMING SOON]` [https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
+- 🌐 Portfolio: [https://jonathanberglund.com](https://jonathanberglund.com)
+- 💼 LinkedIn: [https://www.linkedin.com/in/jonathan-berglund-14a92624a/](https://www.linkedin.com/in/jonathan-berglund-14a92624a/)
 - 🎮 CurseForge: [https://www.curseforge.com/members/SNIP3H4X](https://www.curseforge.com/members/SNIP3H4X)
 - 💬 Discord: `@SNIP3H4X`
 - 📧 Email: [SNIP3H4X@hotmail.com](mailto:SNIP3H4X@hotmail.com)
